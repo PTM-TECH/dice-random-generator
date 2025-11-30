@@ -1,0 +1,26 @@
+body {
+  font-family: verdana;
+  text-align: center;
+  margin-top: 20px;
+}
+.myLabels {
+  font-size: 3em;
+  font-weight: bold;
+  margin: 10px;
+}
+#myBtn {
+  font-size: 3em;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  width: 150px;
+  padding: 10px 5px;
+  background-color: hsl(9, 100%, 60%);
+  cursor: pointer;
+}
+#myBtn:hover {
+  background-color: hsl(9, 100%, 70%);
+}
+#myBtn:active {
+  background-color: hsl(9, 100%, 80%);
+}
